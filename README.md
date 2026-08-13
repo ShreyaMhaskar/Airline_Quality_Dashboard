@@ -83,7 +83,7 @@ DAX was used to create KPIs, calculated columns, and analytical measures.
 
 ## 📷 Dashboard Preview
 
-![Airline Passenger Satisfaction Dashboard](screenshots/dashboard.png)
+![Airline Passenger Satisfaction Dashboard](Airline_Quality_Analysis.png)
 
 ## 📁 Files
 
