@@ -2,13 +2,13 @@
 
 An interactive Power BI dashboard developed to analyze airline passenger satisfaction, service quality, customer segments, and the impact of flight delays.
 
-## 📊 Project Overview
+##  Project Overview
 
 This project analyzes **129,880 passenger records** to understand the factors influencing passenger satisfaction and identify areas where airline service quality can be improved.
 
 The dashboard allows users to interactively explore passenger satisfaction across different demographic, travel, service, and operational dimensions.
 
-## 🎯 Objectives
+##  Objectives
 
 - Analyze overall passenger satisfaction
 - Identify highly and poorly rated airline services
@@ -17,14 +17,14 @@ The dashboard allows users to interactively explore passenger satisfaction acros
 - Analyze satisfaction across age groups and travel classes
 - Provide an interactive dashboard for exploring passenger experience
 
-## 📌 Key KPIs
+##  Key KPIs
 
 - **Total Passengers:** 129.9K
 - **Overall Satisfaction Rate:** 43.4%
 - **Satisfied Passengers:** 56K
 - **Average Departure Delay:** Calculated from the dataset
 
-## 📈 Dashboard Analysis
+##  Dashboard Analysis
 
 ### Passenger Satisfaction
 - Overall satisfaction distribution
@@ -41,7 +41,7 @@ The dashboard allows users to interactively explore passenger satisfaction acros
 - Satisfaction by departure delay category
 - Analysis of how delays relate to passenger satisfaction
 
-## 🔎 Interactive Features
+##  Interactive Features
 
 The dashboard includes interactive slicers for:
 
@@ -53,7 +53,7 @@ The dashboard includes interactive slicers for:
 
 A **Reset Filters** button allows users to quickly return to the overall dashboard view.
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 - **Power BI**
 - **Power Query**
@@ -61,7 +61,7 @@ A **Reset Filters** button allows users to quickly return to the overall dashboa
 - Data Visualization
 - Interactive Slicers & Bookmarks
 
-## 🔄 Data Preparation
+##  Data Preparation
 
 Power Query was used for data transformation and preparation, including:
 
@@ -73,7 +73,7 @@ Power Query was used for data transformation and preparation, including:
 
 DAX was used to create KPIs, calculated columns, and analytical measures.
 
-## 💡 Key Insights
+##  Key Insights
 
 - Overall passenger satisfaction is approximately **43.4%**.
 - Business-class passengers show considerably higher satisfaction than Economy and Economy Plus passengers.
@@ -81,11 +81,11 @@ DAX was used to create KPIs, calculated columns, and analytical measures.
 - Service ratings vary considerably across different airline services.
 - Satisfaction patterns differ across age groups and customer segments.
 
-## 📷 Dashboard Preview
+##  Dashboard Preview
 
 ![Airline Passenger Satisfaction Dashboard](Airline_Quality_Analysis.png)
 
-## 📁 Files
+##  Files
 
 | File | Description |
 |---|---|
@@ -93,7 +93,7 @@ DAX was used to create KPIs, calculated columns, and analytical measures.
 | `Airline_Quality.csv` | Dataset used for analysis |
 | `screenshots/dashboard.png` | Dashboard preview |
 
-## 👩‍💻 Author
+##  Author
 
 **Shreya Mhaskar**
 
